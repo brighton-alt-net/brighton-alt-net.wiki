@@ -20,9 +20,9 @@ http://www.hireright.com/emea/ Queens Road.
  
 http://www.etztec.com James, ex-Microsoft. Timesheets
  
-The Pensions Regulator.
+The Pensions Regulator. (Large government organisation in Trafalgar place)
  
-15 below
+http://15below.com/ (Airline integration systems. Queens Road, 60+ employees)
  
 American Express (.NET work might be at an office outside of Brighton)
  
@@ -60,3 +60,5 @@ www.viccariwheele.co.uk
 Cubeworks (Kentico CMS)
  
 https://majordigital.com/hm (Kentico CMS)
+
+https://www.madgex.com/ Medium sized (60+) company specialising in job sites. Central Brighton location.
