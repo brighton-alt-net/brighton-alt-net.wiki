@@ -62,3 +62,5 @@ Cubeworks (Kentico CMS)
 https://majordigital.com/hm (Kentico CMS)
 
 https://www.madgex.com/ Medium sized (60+) company specialising in job sites. Central Brighton location.
+
+http://www.studygroup.com/ (Large international education company based in New England Quarter behind the station)
